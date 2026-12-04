@@ -2,7 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Open Path">
+<meta name="application-name" content="Open Path">
 <title>Open Path Labs | Your student workspace</title>
 <meta name="description" content="Open Path Labs is a free student workspace: assignments, calendar, study timer, flashcards, AP and SAT prep, DECA, student money tools, and an AI study assistant that knows your schedule.">
 <meta property="og:type" content="website"><meta property="og:title" content="Open Path Labs"><meta property="og:description" content="A free workspace for school: plan, study, and get ahead."><meta property="og:image" content="logo.png">
@@ -702,7 +711,7 @@ footer{border-top:1px solid rgba(148,163,184,.14)}
 <aside class="side" id="side" aria-label="Main">
 <div class="sb-top"><a class="logo" href="#/home"><span class="lg">op</span><span>Open Path</span></a><button class="sb-x" id="sbx" aria-label="Close menu"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <button class="who" id="who" type="button"><span class="avt" id="whoAv">S</span><span class="whot"><b id="whoName">Student</b><small id="whoSub">Tap to set up your profile</small></span><svg class="i chev" viewBox="0 0 24 24"><path d="M8 10l4 4 4-4"/></svg></button>
-<button class="gsi" id="gsi" type="button"><svg viewBox="0 0 48 48" width="16" height="16"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>Sign in with Google</span></button>
+<button class="gsi" id="gsi" type="button"><svg viewBox="0 0 48 48" width="16" height="16"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>Sign in with Google</span></button><button class="inst" id="inst" type="button" hidden><svg class="i" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Install the app</span></button>
 <nav class="links" id="links">
 <h6>General</h6>
 <a href="#/home" data-r="home" class="s-general"><svg class="i " viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Dashboard</span><em class="cnt" data-cnt="home"></em></a>
@@ -4210,6 +4219,18 @@ dialog[open]{animation:pop .3s var(--ease)}
 @media(max-width:620px){.lvgrid{grid-template-columns:1fr 1fr;gap:10px}.lvmeta span{display:none}.lvmeta b{font-size:13px}
  #gbar{left:10px!important;right:10px!important;width:auto!important;max-width:none!important;transform:none!important;flex-wrap:wrap}}
 
+/* install app */
+.inst{margin:2px 12px 4px;display:flex;align-items:center;justify-content:center;gap:8px;padding:8px 10px;border-radius:10px;border:1px dashed rgba(139,108,255,.55);background:rgba(139,108,255,.1);color:var(--acc2);font:600 13px Inter,sans-serif;cursor:pointer;transition:background .2s,transform .2s}
+.inst:hover{background:rgba(139,108,255,.2);transform:translateY(-1px)}.inst[hidden]{display:none!important}.inst .i{width:16px;height:16px}
+.instapp{display:flex;gap:14px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:14px;padding:12px}.instapp img{border-radius:13px}.instapp b{display:block;font-size:15px}
+.inststeps{margin:0 0 4px 20px;display:grid;gap:8px;font-size:14px;line-height:1.5}.kbdi{display:inline-grid;place-items:center;min-width:24px;height:22px;border:1px solid var(--line2);border-radius:6px;font-size:13px;padding:0 4px}
+#instd .sec-t{margin-top:10px}
+/* when opened as an installed app: respect the phone notch and home bar */
+.pwa .topbar{padding-top:env(safe-area-inset-top);height:calc(58px + env(safe-area-inset-top))}
+.pwa .side{padding-top:env(safe-area-inset-top);padding-bottom:env(safe-area-inset-bottom)}
+.pwa .page{padding-bottom:calc(70px + env(safe-area-inset-bottom))!important}
+@media(display-mode:standalone){body{overscroll-behavior-y:none}}
+
 </style>
 <script>
 /* ===== OPEN PATH v8: student workspace (dashboard, planner, career and finance tools) ===== */
@@ -4831,6 +4852,25 @@ $("#gsi").onclick=e=>{e.stopPropagation();sideOpen(false);if(typeof acctMenu==="
 try{const _au=acctUI;window.acctUI=function(){_au();whoUI();if(cur==="home")dash()}}catch(e){}
 gsiUI();
 on("[data-obg]","click",e=>{e.stopPropagation();if(GOOGLE_CLIENT_ID&&!USR.u){acctMenu(true);$("#acm").classList.remove("fromside")}else $("#who").click()});
+
+/* =================== INSTALL AS A PHONE APP (PWA) =================== */
+const standalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+let deferredInstall=null;
+if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstall=e;instUI()});
+window.addEventListener("appinstalled",()=>{deferredInstall=null;instUI();toast("Open Path is on your home screen");try{spark()}catch(e){}});
+function instUI(){const b=$("#inst");if(b)b.hidden=standalone()||!(deferredInstall||isIOS||/android/i.test(navigator.userAgent)||location.protocol==="https:")}
+document.body.insertAdjacentHTML("beforeend",`<dialog id="instd" class="v8 dlg"><div class="fm"><div class="ch"><h3 style="font-size:18px">Put Open Path on your phone</h3><button class="ibtn" id="instx" aria-label="Close">✕</button></div>
+<div class="instapp"><img src="icons/icon-192.png" alt="" width="56" height="56"><div><b>Open Path</b><span class="tiny">Free. Opens full screen like any app.</span></div></div>
+<div id="insthow"></div></div></dialog>`);
+const HOW={ios:`<p class="sec-t">On iPhone or iPad (Safari)</p><ol class="inststeps"><li>Tap the <b>Share</b> button <span class="kbdi">⬆︎</span> at the bottom of Safari.</li><li>Scroll down and tap <b>Add to Home Screen</b>.</li><li>Tap <b>Add</b>. Open Path is now on your home screen.</li></ol><p class="note">Using Chrome on iPhone? Tap the share icon in the address bar, then Add to Home Screen.</p>`,
+ android:`<p class="sec-t">On Android (Chrome)</p><ol class="inststeps"><li>Tap the <b>⋮</b> menu in the top right.</li><li>Tap <b>Install app</b> or <b>Add to Home screen</b>.</li><li>Tap <b>Install</b>.</li></ol>`,
+ desk:`<p class="sec-t">On a laptop (Chrome or Edge)</p><ol class="inststeps"><li>Click the install icon <span class="kbdi">⊕</span> on the right side of the address bar.</li><li>Click <b>Install</b>. Open Path gets its own window and a desktop icon.</li></ol>`};
+$("#inst").onclick=async()=>{sideOpen(false);if(deferredInstall){deferredInstall.prompt();const r=await deferredInstall.userChoice.catch(()=>null);deferredInstall=null;instUI();return}const a=/android/i.test(navigator.userAgent);$("#insthow").innerHTML=isIOS?HOW.ios+HOW.android:a?HOW.android+HOW.ios:HOW.desk+HOW.ios+HOW.android;$("#instd").showModal()};
+$("#instx").onclick=()=>$("#instd").close();
+if(standalone())document.documentElement.classList.add("pwa");
+instUI();
 
 /* ---------- boot ---------- */
 $$(".page .head,.page .st").forEach(e=>{if(!e.closest("#p-home"))e.classList.add("vis")});
